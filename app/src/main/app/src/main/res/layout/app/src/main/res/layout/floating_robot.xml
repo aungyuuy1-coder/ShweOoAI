@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://android.com"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="4dp">
+
+    <TextView
+        android:id="@+id/tvRobotIcon"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:text="🤖"
+        android:textSize="32sp"
+        android:gravity="center"
+        android:background="@android:drawable/dialog_holo_light_frame" />
+
+</FrameLayout>
